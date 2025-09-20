@@ -23,4 +23,4 @@ I’m a passionate software developer from Toronto 🇨🇦. I graduated with a 
 
 ### Badges
 
-<a href="https://github.com/anajafizadeh" align="left"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=anajafizadeh&langs_count=10&title_color=ffffff&text_color=ffffff&icon_color=f97316&bg_color=000000&hide_border=true&locale=en&custom_title=Top%20%Languages" alt="Top Languages" /></a>
+[![GitHub Streak](https://streak-stats.demolab.com?user=anajafizadeh&theme=tokyonight&hide_current_streak=true)](https://git.io/streak-stats)
