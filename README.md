@@ -1,55 +1,26 @@
-<!-- Banner -->
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?color=%2336BCF7&lines=Hey+there!+I'm+Amirali;Software+Developer+from+Toronto;Always+learning+always+building)](https://git.io/typing-svg)
+Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif) My name is Amirali
+================================================================================================================================
 
----
+Software Developer and Tech Enthusiast
+--------------------------------------
 
-# 👋 About Me  
-Hi, I’m **Amirali Najafizadeh**, a software developer and tech enthusiast from Toronto.  
-I graduated with a degree in Computer Science from TMU (formerly Ryerson) in 2024.  
-I love solving problems with code and I bring a fun, outgoing personality wherever I go.  
+I’m a passionate software developer from Toronto 🇨🇦. I graduated with a Bachelor of Science in Computer Science from Toronto Metropolitan University (formerly Ryerson) in 2024. I specialize in backend development, but I also have experience in full stack development. My preferred tech stack is Python, Django, PostgreSQL, and React.
 
----
+* 🌍  I'm based in Toronto
+* 🖥️  See my portfolio at [My portfolio](http://anajafizadeh.github.io/Amirali-Najafizadeh/)
+* ✉️  You can contact me at [amirali.najafizadeh.work@gmail.com](mailto:amirali.najafizadeh.work@gmail.com)
+* 🚀  I'm currently working on Medisim, an AI-powered educational software that acts as a patient
+* 👥  I'm looking to collaborate on interesting projects
 
-## 💡 What I Do  
-- Build tools that save people time (like an internal API at TMU that automated 25+ tasks 🚀)  
-- Work with Python, Django, SQL, and REST APIs while always exploring new tech  
-- Turn ideas into products, whether that’s a chatbot, a web app, or a just-for-fun side project  
+### 💻 Tech Stack
+<p align="left">
+<a href="https://www.python.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/python-colored.svg" alt="Python" title="Python" width="36" height="36" /></a><a href="https://git-scm.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/git-colored.svg" alt="Git" title="Git" width="36" height="36" /></a><a href="https://docs.microsoft.com/en-us/cpp/?view=msvc-170" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/cplusplus-colored.svg" alt="C++" title="C++" width="36" height="36" /></a><a href="https://www.rust-lang.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/rust-colored-dark.svg" alt="Rust" title="Rust" width="36" height="36" /></a><a href="https://code.visualstudio.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/visualstudiocode-colored.svg" alt="VS Code" title="VS Code" width="36" height="36" /></a><a href="https://www.vim.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/vim-colored.svg" alt="Vim" title="Vim" width="36" height="36" /></a><a href="https://developer.mozilla.org/en-US/docs/Glossary/HTML5" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/html5-colored.svg" alt="HTML5" title="HTML5" width="36" height="36" /></a><a href="https://reactjs.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/react-colored.svg" alt="React" title="React" width="36" height="36" /></a><a href="https://www.w3.org/TR/CSS/#css" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/css3-colored.svg" alt="CSS3" title="CSS3" width="36" height="36" /></a><a href="https://getbootstrap.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/bootstrap-colored.svg" alt="Bootstrap" title="Bootstrap" width="36" height="36" /></a><a href="https://vitejs.dev/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/vite-colored.svg" alt="Vite" title="Vite" width="36" height="36" /></a><a href="https://www.postgresql.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/postgresql-colored.svg" alt="PostgreSQL" title="PostgreSQL" width="36" height="36" /></a><a href="https://www.adobe.com/uk/products/illustrator.html" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/illustrator-colored-dark.svg" alt="Illustrator" title="Illustrator" width="36" height="36" /></a><a href="https://store.arduino.cc/?gclid=Cj0KCQjw2eilBhCCARIsAG0Pf8uueBifykWcsSS4LPESeGQfxGVKJYnzV7bz471XfknQJy_1VINVWM8aAkLtEALw_wcB" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/arduino-colored.svg" alt="Arduino" title="Arduino" width="36" height="36" /></a><a href="https://www.djangoproject.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/django-colored-dark.svg" alt="Django" title="Django" width="36" height="36" /></a><a href="https://www.docker.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/docker-colored.svg" alt="Docker" title="Docker" width="36" height="36" /></a>
+</p>
 
----
+### 🌐 Socials
 
-## 🎯 What I Bring  
-- A balance of problem solving and creativity (yes, I’ll refactor your API and design a clean UI for it too)  
-- A habit of learning fast and diving deep into new technologies  
-- An outgoing, team-first mindset that keeps work fun while shipping solid results  
+<p align="left"> <a href="https://www.github.com/anajafizadeh" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" width="32" height="32" alt="GitHub" title="GitHub" /> </picture> </a> <a href="https://www.linkedin.com/in/amirali-najafizadeh" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" width="32" height="32" alt="LinkedIn" title="LinkedIn" /> </picture> </a></p>
 
----
+### Badges
 
-## ⚡ Fun Side of Me  
-- ⚽ Soccer player and 🥊 boxing enthusiast  
-- 🕹️ Built a Flappy Bird clone in C++ and a spy party game just for fun  
-- 🎨 Enjoy design and making projects look good, not just work well  
-
-<img src="https://media.giphy.com/media/du3J3cXyzhj75IOgvA/giphy.gif" width="300" alt="coding gif"/>
-
----
-
-## 🚀 Projects You Might Like  
-- **[Wicks](#)** – Real-time Django chat app  
-- **[Drink Your Water](#)** – iOS app that reminds you to stay hydrated  
-- **[Spy Game](#)** – Browser-based party game with hidden roles  
-- **[Medisim](#)** – GPT-powered patient simulator for medical students  
-
----
-
-## 📊 Fun Stats  
-![visitors](https://visitor-badge.laobi.icu/badge?page_id=anajafizadeh)  
-![snake gif](https://github.com/anajafizadeh/anajafizadeh/blob/output/github-contribution-grid-snake.svg)
-
----
-
-## 🌍 Let’s Connect  
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?logo=linkedin&logoColor=white)](https://linkedin.com/in/amirali-najafizadeh)  
-[![GitHub](https://img.shields.io/badge/GitHub-black?logo=github&logoColor=white)](https://github.com/anajafizadeh)  
-[![Portfolio](https://img.shields.io/badge/Portfolio-000?logo=vercel&logoColor=white)](https://anajafizadeh.github.io/Amirali-Najafizadeh)  
-
-✨ Thanks for stopping by. Always happy to connect and collaborate!  
+<a href="https://github.com/anajafizadeh" align="left"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=anajafizadeh&langs_count=10&title_color=ffffff&text_color=ffffff&icon_color=f97316&bg_color=000000&hide_border=true&locale=en&custom_title=Top%20%Languages" alt="Top Languages" /></a>
