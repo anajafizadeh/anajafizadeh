@@ -7,7 +7,7 @@ Software Developer and Tech Enthusiast
 I’m a passionate software developer from Toronto 🇨🇦. I graduated with a Bachelor of Science in Computer Science from Toronto Metropolitan University (formerly Ryerson) in 2024. I specialize in backend development, but I also have experience in full stack development. My preferred tech stack is Python, Django, PostgreSQL, and React.
 
 * 🌍  I'm based in Toronto
-* 🖥️  See my portfolio at [My portfolio](http://anajafizadeh.github.io/Amirali-Najafizadeh/)
+* 🖥️  See my portfolio at [My portfolio](https://www.amiralinajafizadeh.com/)
 * ✉️  You can contact me at [amirali.najafizadeh.work@gmail.com](mailto:amirali.najafizadeh.work@gmail.com)
 * 🚀  I'm currently working on Medisim, an AI-powered educational software that acts as a patient
 * 👥  I'm looking to collaborate on interesting projects
